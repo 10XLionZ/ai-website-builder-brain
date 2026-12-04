@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "typo_dictionary": {
+    "websit": "website",
+    "vebsite": "website",
+    "wepsite": "website",
+    "bnaao": "banao",
+    "bnado": "banado",
+    "kro": "karo",
+    "calr": "color",
+    "colr": "color",
+    "emage": "image",
+    "galery": "gallery",
+    "formm": "form",
+    "blak": "dark",
+    "tik tak toe": "tic tac toe"
+  },
+  "hinglish_words": [
+    "banao", "banado", "karo", "kardo", "chahiye", "hai", "hain",
+    "mera", "meri", "ek", "rang", "lagao", "likho", "jaisa", "iska"
+  ],
+  "color_rules": {
+    "red": "#E63946",
+    "लाल": "#E63946",
+    "green": "#2A9D8F",
+    "हरा": "#2A9D8F",
+    "blue": "#007BFF",
+    "नीला": "#007BFF",
+    "dark": "#121212",
+    "काला": "#121212",
+    "orange": "#FF5722",
+    "नारंगी": "#FF5722"
+  },
+  "section_blocks": {
+    "contact_form": "<section style='padding:30px;text-align:center;'><h2>Contact Us</h2><input type='text' placeholder='Your Name' style='width:85%;padding:10px;margin:8px;'><br><input type='email' placeholder='Your Email' style='width:85%;padding:10px;margin:8px;'><br><button style='background:{{BTN_COLOR}};color:white;padding:12px 24px;border:none;border-radius:6px;'>Send Message</button></section>",
+    "service_cards": "<section style='display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:20px;'><div style='border:1px solid {{BTN_COLOR}};padding:20px;border-radius:8px;width:250px;'><h3>Fast Service</h3><p>High quality solutions for your business.</p></div><div style='border:1px solid {{BTN_COLOR}};padding:20px;border-radius:8px;width:250px;'><h3>24/7 Support</h3><p>We are always here to help you grow.</p></div></section>"
+  }
+}
