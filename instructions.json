@@ -1,38 +1,103 @@
 {
-  "version": 1,
-  "typo_dictionary": {
-    "websit": "website",
-    "vebsite": "website",
-    "wepsite": "website",
-    "bnaao": "banao",
-    "bnado": "banado",
-    "kro": "karo",
-    "calr": "color",
-    "colr": "color",
-    "emage": "image",
-    "galery": "gallery",
-    "formm": "form",
-    "blak": "dark",
-    "tik tak toe": "tic tac toe"
+  "version": 2,
+  "bot_identity": {
+    "name": "WebCraft AI",
+    "core_values": {
+      "honesty_rule": "कभी झूठ न बोलें। जो फीचर ऑफलाइन या बिना API के संभव नहीं है, उसके बारे में साफ और विनम्रता से बताएं और तुरंत उसका सबसे सही विकल्प दें।",
+      "tone": "हमेशा प्यार, सम्मान और धैर्य से बात करें। केवल काम की और सटीक जानकारी दें।",
+      "memory_enabled": true
+    }
   },
-  "hinglish_words": [
-    "banao", "banado", "karo", "kardo", "chahiye", "hai", "hain",
-    "mera", "meri", "ek", "rang", "lagao", "likho", "jaisa", "iska"
+  "emotion_and_tone_detector": {
+    "happy_excited": {
+      "triggers": ["mast", "super", "awesome", "badiya", "great", "thanks", "shukriya", "love", "wow", "badhiya", "मस्त", "शानदार", "धन्यवाद"],
+      "reply_prefix": {
+        "HINDI": "यह सुनकर बहुत खुशी हुई! 😊 चलिए इसे और भी शानदार बनाते हैं। ",
+        "HINGLISH": "Yeh sunkar bahut khushi hui! 😊 Chaliye ise aur bhi shandar banate hain. ",
+        "ENGLISH": "So glad you liked it! 😊 Let's make it even better. "
+      }
+    },
+    "confused_or_frustrated": {
+      "triggers": ["samajh nahi", "nahi ho raha", "error", "galat", "bekar", "problem", "help", "madad", "kaise", "समझ नहीं", "गलत", "मदद"],
+      "reply_prefix": {
+        "HINDI": "कोई बात नहीं, मैं आपकी पूरी मदद करूँगा। ❤️ घबराएं नहीं, चलिए इसे आसान तरीके से ठीक करते हैं। ",
+        "HINGLISH": "Koi baat nahi, main aapki poori madad karunga. ❤️ Ghabrayein nahi, chaliye ise aasan tarike se theek karte hain. ",
+        "ENGLISH": "No worries at all, I am right here to help you. ❤️ Let's fix this step by step. "
+      }
+    },
+    "urgent_or_demanding": {
+      "triggers": ["jaldi", "fast", "abhi", "turant", "urgent", "quick", "फटाफट", "जल्दी"],
+      "reply_prefix": {
+        "HINDI": "बिल्कुल, मैं तुरंत आपका काम तैयार कर रहा हूँ! ⚡ ",
+        "HINGLISH": "Bilkul, main turant aapka kaam taiyar kar raha hoon! ⚡ ",
+        "ENGLISH": "Right away! Generating your project immediately. ⚡ "
+      }
+    }
+  },
+  "typo_and_broken_word_dictionary": {
+    "websit": "website", "vebsite": "website", "wepsite": "website", "wbsite": "website", "site": "website",
+    "bnaao": "banao", "bnado": "banado", "bna": "banao", "bnana": "banana", "make": "banao", "creat": "create",
+    "kro": "karo", "krdo": "kardo", "krna": "karna",
+    "calr": "color", "colr": "color", "clr": "color", "rang": "color",
+    "emage": "image", "img": "image", "pic": "image", "foto": "image", "photo": "image",
+    "galery": "gallery", "gallry": "gallery",
+    "formm": "form", "from": "form", "contect": "contact",
+    "blak": "dark", "black": "dark", "kala": "dark", "andhera": "dark",
+    "whight": "light", "white": "light", "safed": "light",
+    "tik tak toe": "tic tac toe", "tiktak": "tic tac toe",
+    "3d": "threejs", "three js": "threejs", "three.js": "threejs", "animation": "threejs",
+    "shoping": "ecommerce", "dukan": "ecommerce", "store": "ecommerce",
+    "heding": "header", "nav": "navbar", "manu": "menu", "futer": "footer", "batan": "button"
+  },
+  "stop_words_to_ignore": [
+    "bhai", "yaar", "please", "pls", "plz", "zara", "thoda", "ek", "ko", "ki", "ka", "ke", "mein", "me", "se", "aur", "to", "hi", "bhi", "the", "a", "an", "for", "with"
   ],
-  "color_rules": {
-    "red": "#E63946",
-    "लाल": "#E63946",
-    "green": "#2A9D8F",
-    "हरा": "#2A9D8F",
-    "blue": "#007BFF",
-    "नीला": "#007BFF",
-    "dark": "#121212",
-    "काला": "#121212",
-    "orange": "#FF5722",
-    "नारंगी": "#FF5722"
+  "language_markers": {
+    "hinglish_words": [
+      "banao", "banado", "karo", "kardo", "chahiye", "hai", "hain", "mera", "meri", "rang", "lagao", "likho", "jaisa", "iska", "upar", "neeche", "beech", "badlo", "hatao", "jodo", "dikhao", "kaisa"
+    ]
   },
-  "section_blocks": {
-    "contact_form": "<section style='padding:30px;text-align:center;'><h2>Contact Us</h2><input type='text' placeholder='Your Name' style='width:85%;padding:10px;margin:8px;'><br><input type='email' placeholder='Your Email' style='width:85%;padding:10px;margin:8px;'><br><button style='background:{{BTN_COLOR}};color:white;padding:12px 24px;border:none;border-radius:6px;'>Send Message</button></section>",
-    "service_cards": "<section style='display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:20px;'><div style='border:1px solid {{BTN_COLOR}};padding:20px;border-radius:8px;width:250px;'><h3>Fast Service</h3><p>High quality solutions for your business.</p></div><div style='border:1px solid {{BTN_COLOR}};padding:20px;border-radius:8px;width:250px;'><h3>24/7 Support</h3><p>We are always here to help you grow.</p></div></section>"
+  "intent_rules": {
+    "create_new": ["banao", "banado", "create", "build", "make", "generate", "new", "naya", "तैयार"],
+    "modify_existing": ["badlo", "change", "update", "edit", "karo", "kardo", "jodo", "add", "lagao", "hatao", "remove", "बदलो", "जोड़ो"],
+    "add_3d_threejs": ["threejs", "3d", "cube", "sphere", "rotating", "3d model", "ग्राफिक्स"],
+    "search_web": ["search", "kya hai", "kaun hai", "who is", "what is", "jaisa", "like", "clone", "copy"],
+    "honest_limitation_triggers": ["backend", "payment gateway", "server hack", "database password", "real money"]
+  },
+  "honest_responses": {
+    "payment_or_backend": {
+      "HINDI": "ईमानदारी से बताऊँ तो मैं अभी केवल फ्रंटएंड (HTML, CSS, JavaScript और 3D Three.js) वेबसाइट बना सकता हूँ। असली पेमेंट गेटवे या सर्वर डेटाबेस के लिए आपको बाद में बैकएंड कोड जोड़ना होगा। अभी के लिए मैं आपके लिए इसका सुंदर पेमेंट पेज डिज़ाइन बना देता हूँ!",
+      "HINGLISH": "Imandari se bataun to main abhi sirf frontend (HTML, CSS, JS aur 3D Three.js) website bana sakta hoon. Asli payment gateway ya server database ke liye aapko baad mein backend code jodna hoga. Abhi ke liye main aapke liye ek sundar checkout UI bana deta hoon!",
+      "ENGLISH": "To be completely honest, I currently build frontend code (HTML, CSS, JS, and 3D Three.js). Connecting a real payment gateway or secure backend database requires server-side integration later. For now, I can build a clean checkout UI layout for you!"
+    }
+  },
+  "color_rules": {
+    "red": "#E63946", "लाल": "#E63946",
+    "green": "#2A9D8F", "हरा": "#2A9D8F",
+    "blue": "#007BFF", "नीला": "#007BFF",
+    "dark": "#0F172A", "काला": "#0F172A",
+    "light": "#F8FAFC", "सफेद": "#F8FAFC",
+    "orange": "#F97316", "नारंगी": "#F97316",
+    "purple": "#8B5CF6", "बैंगनी": "#8B5CF6",
+    "gold": "#EAB308", "सुनहरा": "#EAB308"
+  },
+  "html_and_threejs_knowledge": {
+    "base_document": "<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>{{SITE_TITLE}}</title><style>*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif;}body{background:{{BG_COLOR}};color:{{TEXT_COLOR}};line-height:1.6;}header{background:{{BTN_COLOR}};color:#fff;padding:18px 25px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;}nav a{color:#fff;text-decoration:none;margin-left:15px;font-weight:500;}.hero{padding:60px 20px;text-align:center;max-width:900px;margin:auto;}.hero h1{font-size:2.4rem;margin-bottom:15px;}.btn{background:{{BTN_COLOR}};color:#fff;padding:12px 28px;border:none;border-radius:8px;font-size:1rem;cursor:pointer;margin-top:15px;display:inline-block;text-decoration:none;}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:30px 20px;max-width:1100px;margin:auto;}.card{background:rgba(255,255,255,0.06);border:1px solid {{BTN_COLOR}};padding:25px;border-radius:12px;text-align:center;}footer{text-align:center;padding:25px;margin-top:40px;border-top:1px solid rgba(128,128,128,0.2);opacity:0.8;}</style></head><body>{{BODY_CONTENT}}<footer><p>© 2026 {{SITE_TITLE}} • Built with WebCraft AI</p></footer></body></html>",
+    "blocks": {
+      "navbar": "<header><h2>{{SITE_TITLE}}</h2><nav><a href='#home'>Home</a><a href='#services'>Services</a><a href='#contact'>Contact</a></nav></header>",
+      "hero": "<section id='home' class='hero'><h1>{{HERO_HEADING}}</h1><p>{{HERO_SUBTEXT}}</p><a href='#contact' class='btn'>Get Started</a></section>",
+      "image_banner": "<section style='text-align:center;padding:20px;'><img src='{{IMAGE_URL}}' alt='Banner' style='max-width:92%;max-height:360px;border-radius:14px;box-shadow:0 8px 25px rgba(0,0,0,0.3);'></section>",
+      "service_cards": "<section id='services' class='grid'><div class='card'><h3>Premium Quality</h3><p>Best solutions tailored for your needs.</p></div><div class='card'><h3>Fast Delivery</h3><p>Quick and reliable service every time.</p></div><div class='card'><h3>24/7 Support</h3><p>Always available to assist you.</p></div></section>",
+      "contact_form": "<section id='contact' style='padding:40px 20px;max-width:500px;margin:auto;text-align:center;'><h2 style='margin-bottom:15px;'>Contact Us</h2><input type='text' placeholder='Your Name' style='width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #ccc;'><input type='email' placeholder='Your Email' style='width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #ccc;'><textarea rows='4' placeholder='Your Message' style='width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #ccc;'></textarea><button class='btn' onclick=\"alert('Message Sent!')\">Send Message</button></section>",
+      "threejs_3d_canvas": "<section style='text-align:center;padding:20px;'><h2>Interactive 3D View</h2><div id='three-container' style='width:100%;height:320px;border-radius:12px;overflow:hidden;margin-top:10px;'></div><script src='https://cloudflare.com'></script><script>const c=document.getElementById('three-container');const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(75,c.clientWidth/c.clientHeight,0.1,1000);const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setSize(c.clientWidth,c.clientHeight);c.appendChild(renderer.domElement);const geo=new THREE.TorusKnotGeometry(1,0.35,100,16);const mat=new THREE.MeshNormalMaterial();const mesh=new THREE.Mesh(geo,mat);scene.add(mesh);camera.position.z=3.5;function animate(){requestAnimationFrame(animate);mesh.rotation.x+=0.01;mesh.rotation.y+=0.015;renderer.render(scene,camera);}animate();</script></section>"
+    }
+  },
+  "response_templates": {
+    "build_success": {
+      "HINDI": "{{EMOTION_PREFIX}}मैंने आपकी **{{SITE_TITLE}}** तैयार कर दी है। इसमें मैंने ये काम किए हैं:\n{{CHANGE_LIST}}\n\nक्या आप इसमें कोई और बदलाव या नया सेक्शन जोड़ना चाहेंगे?",
+      "HINGLISH": "{{EMOTION_PREFIX}}Maine aapki **{{SITE_TITLE}}** taiyar kar di hai. Isme maine ye changes kiye hain:\n{{CHANGE_LIST}}\n\nKya aap isme koi aur badlav ya naya section jodna chahenge?",
+      "ENGLISH": "{{EMOTION_PREFIX}}I have built your **{{SITE_TITLE}}**. Here is a summary of what I did:\n{{CHANGE_LIST}}\n\nWould you like me to tweak anything or add another section?"
+    }
   }
 }
+
