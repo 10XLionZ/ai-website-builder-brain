@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Size Converter | AIVIZEX Free Online Tool</title><meta name="description" content="Free data size converter to convert bits, bytes, KB, MB, GB and TB. Choose decimal or binary units and calculate storage sizes instantly.">
+<meta name="keywords" content="data size converter, bit to byte, KB to MB, GB to TB converter"><meta name="robots" content="index,follow">
+<link rel="canonical" href="https://YOUR-TOOLS-DOMAIN/data-size-converter.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Data Size Converter | AIVIZEX Free Online Tool">
+<meta property="og:description" content="Free data size converter to convert bits, bytes, KB, MB, GB and TB. Choose decimal or binary units and calculate storage sizes instantly."><meta name="theme-color" content="#10172a">
+<style>
+:root{--bg:#0b1020;--panel:#151e33;--panel2:#1b2944;--text:#f4f7ff;--muted:#aab6d0;--line:#2b3a58;--a:#7c8cff;--b:#39d6c5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#202b52 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,Arial,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:22px 16px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}.brand{font-weight:900;letter-spacing:.08em}.brand span{color:var(--b)}.back{text-decoration:none;border:1px solid var(--line);padding:9px 13px;border-radius:12px;background:#151e33;color:#aebaff}
+.hero{padding:24px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#182543,#111a2d)}.eyebrow{color:var(--b);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.13em}h1{font-size:clamp(27px,5vw,42px);line-height:1.12;margin:9px 0}.intro{color:var(--muted);max-width:720px;margin:0}.tool{margin-top:18px;padding:22px;border:1px solid var(--line);border-radius:22px;background:var(--panel)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}@media(max-width:620px){.grid{grid-template-columns:1fr}}label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}input,textarea,select{width:100%;padding:12px 13px;border:1px solid #3a4b70;border-radius:12px;background:#0d1527;color:var(--text);font:inherit}textarea{min-height:150px;resize:vertical}.field{margin-bottom:14px}button{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(100deg,var(--a),#9b73ff);color:white;font-weight:800;font-size:15px;cursor:pointer}.result{margin-top:18px;padding:17px;border-radius:16px;background:#0c1528;border:1px solid #334362;min-height:58px}.result strong{color:var(--b)}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:14px}.stat{padding:13px;border-radius:13px;background:var(--panel2);border:1px solid var(--line)}.stat b{display:block;font-size:20px;color:var(--b);overflow-wrap:anywhere}.stat small,.note,.content p,.content li{color:var(--muted)}.content{margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:20px;background:#111a2c}h2{font-size:21px;margin:0 0 8px}footer{margin-top:24px;color:var(--muted);font-size:13px;text-align:center}
+</style></head><body><main class="wrap">
+<header class="top"><div class="brand">AI<span>VIZEX</span> TOOLS</div><a class="back" href="index.html">← All Tools</a></header>
+<section class="hero"><div class="eyebrow">Popular Tools · Free Online Tool</div><h1>💾 Data Size Converter</h1><p class="intro">Convert between bits, bytes, KB, MB, GB and TB using decimal or binary units. Select a value, source unit, target unit and decimal or binary system. The converter calculates the equivalent data size.</p></section>
+<section class="tool">
+<div class="grid">
+ <div class="field"><label>Value</label><input id="value" type="number" min="0" step="any" value="1"></div>
+ <div class="field"><label>Convert from</label><select id="from"><option value="bit">Bit (b)</option><option value="byte">Byte (B)</option><option value="KB">Kilobyte (KB)</option><option value="MB" selected>Megabyte (MB)</option><option value="GB">Gigabyte (GB)</option><option value="TB">Terabyte (TB)</option></select></div>
+ <div class="field"><label>Convert to</label><select id="to"><option value="bit">Bit (b)</option><option value="byte">Byte (B)</option><option value="KB">Kilobyte (KB)</option><option value="MB">Megabyte (MB)</option><option value="GB" selected>Gigabyte (GB)</option><option value="TB">Terabyte (TB)</option></select></div>
+ <div class="field"><label>Unit system</label><select id="system"><option value="decimal">Decimal (1 KB = 1,000 bytes)</option><option value="binary">Binary (1 KiB = 1,024 bytes)</option></select></div>
+</div>
+<button id="go">Convert data size</button>
+<div class="result" id="out" aria-live="polite">Your converted data size will appear here.</div>
+<p class="note">Decimal units are commonly used for storage device labels. Binary units use powers of 1,024; technically these are KiB, MiB, GiB and TiB.</p></section>
+<section class="content"><h2>How to use Data Size Converter</h2><p>Select a value, source unit, target unit and decimal or binary system. The converter calculates the equivalent data size.</p><ol><li>Enter your value or text.</li><li>Select the required unit or calculation option.</li><li>Review the result and change inputs to compare.</li></ol><h2>Frequently asked questions</h2><p><b>Is this tool free?</b><br>Yes. It runs in your browser and is free to use.</p><p><b>Are results exact?</b><br>Results follow the selected calculation method. Estimates may vary where stated.</p></section>
+<footer>© AIVIZEX · Free online tools</footer></main><script>const $=id=>document.getElementById(id);
+function run(){
+ const v=Number($("value").value), sys=$("system").value, base=sys==="binary"?1024:1000;
+ const units={bit:0,byte:1,KB:2,MB:3,GB:4,TB:5};
+ if(!Number.isFinite(v)||v<0){$("out").textContent="Enter a valid non-negative value.";return}
+ const from= $("from").value, to=$("to").value;
+ const bitsPerByte=8;
+ const inBytes=from==="bit"?v/8:v*Math.pow(base,units[from]-1);
+ const result=to==="bit"?inBytes*8:inBytes/Math.pow(base,units[to]-1);
+ $("out").innerHTML="<strong>"+v.toLocaleString()+" "+from+" = "+result.toLocaleString(undefined,{maximumFractionDigits:10})+" "+to+"</strong><div class='stats'><div class='stat'><b>"+(inBytes*8).toLocaleString(undefined,{maximumFractionDigits:4})+"</b><small>Bits</small></div><div class='stat'><b>"+inBytes.toLocaleString(undefined,{maximumFractionDigits:6})+"</b><small>Bytes</small></div></div>";
+}
+$("go").onclick=run;["value","from","to","system"].forEach(id=>$(id).addEventListener("input",run));run();</script></body></html>
